@@ -4,6 +4,6 @@ OLED and AMOLED friendly themes, userstyles and userscripts for apps you already
 
 - [Browse the themes](https://github.com/TastefulOLED/Tasteful-OLED#themes)
 - [Request a theme](https://github.com/TastefulOLED/Tasteful-OLED/issues/new?template=theme-request.yml)
-- [Read the rules every theme follows](https://github.com/TastefulOLED/Tasteful-OLED#the-rules)
+- [See how it works](https://github.com/TastefulOLED/Tasteful-OLED#how-it-works)
 
 Everything here is MIT licensed.
