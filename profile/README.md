@@ -1,6 +1,6 @@
 ## Tasteful OLED
 
-OLED and AMOLED friendly themes, userstyles and userscripts for apps you already use. Each app keeps its own colors, brought as close to black as they'll go.
+OLED and AMOLED friendly dark themes and userscripts for the sites and apps you already use. The darkest surface goes pure black, the layers above it stay a step apart, and accent colors stay the ones the site shipped.
 
 - [Browse the themes](https://github.com/TastefulOLED/Tasteful-OLED#themes)
 - [Request a theme](https://github.com/TastefulOLED/Tasteful-OLED/issues/new?template=theme-request.yml)
